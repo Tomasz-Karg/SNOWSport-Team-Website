@@ -1,5 +1,6 @@
 # Design references stay local; they are not needed by the published site.
 /Prototype Pictures/
+/docs/
 
 # Local operating-system files.
 .DS_Store
