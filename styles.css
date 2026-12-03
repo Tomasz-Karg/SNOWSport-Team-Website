@@ -25,8 +25,6 @@ h1, h2, h3 { line-height: 1.12; }
 h1 { font-size: 64px; font-weight: 600; letter-spacing: -.045em; }
 h2 { font-size: 40px; font-weight: 600; letter-spacing: -.035em; margin-bottom: 24px; }
 h3 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 16px; }
-.eyebrow { color: var(--secondary); font-size: 14px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 16px; }
-.eyebrow-dark { color: var(--accent); }
 .hero { min-height: 680px; display: flex; align-items: center; }
 .hero-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; align-items: center; padding-block: 80px; }
 .hero-copy { grid-column: span 7; padding-right: 48px; }
@@ -48,7 +46,7 @@ h3 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 1
 
 .events-card { grid-column: span 5; background: var(--accent); color: var(--white); padding: 40px; }
 .events-card h2 { font-size: 40px; color: var(--white); margin-bottom: 16px; }
-.events-card > p:not(.eyebrow):not(.events-note) { font-size: 16px; margin-bottom: 24px; }
+.events-card > p:not(.events-note) { font-size: 16px; margin-bottom: 24px; }
 .event { display: grid; grid-template-columns: 80px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(220,227,234,.5); }
 .event[href] { color: inherit; text-decoration: none; }
 .event[href]:hover .event-details strong { text-decoration: underline; text-underline-offset: 3px; }
@@ -87,7 +85,21 @@ h3 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 1
 .info-card p { margin-bottom: 24px; }
 .info-card .text-link { margin-top: auto; }
 .section-tint .info-card { border-color: var(--background); }
-.destination-grid { margin: 40px 0; }
+.destination-list { display: grid; gap: 48px; margin: 48px 0 40px; }
+.destination-feature { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); background: var(--white); }
+.destination-feature--reverse .destination-visual { order: 2; }
+.destination-visual { min-height: 360px; background-color: #b7c8d8; background-position: center; background-size: cover; }
+.destination-visual--montafon {
+  --destination-photo: none;
+  background-image: linear-gradient(135deg, rgba(40,76,140,.34), rgba(32,42,53,.06)), var(--destination-photo);
+}
+.destination-visual--davos {
+  --destination-photo: none;
+  background-image: linear-gradient(135deg, rgba(40,76,140,.28), rgba(32,42,53,.12)), var(--destination-photo);
+}
+.destination-content { align-self: center; padding: 48px; }
+.destination-content h3 { font-size: 36px; }
+.destination-content p { max-width: 46ch; margin-bottom: 0; }
 .context-note { border-left: 4px solid var(--accent); padding-left: 16px; margin: 32px 0; }
 .check-list, .link-list { padding-left: 24px; }
 .check-list li, .link-list li { margin-bottom: 12px; }
@@ -156,6 +168,10 @@ h3 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 1
   .page-hero { padding: 72px 0; }
   .page-lead, .hero-lead { font-size: 20px; }
   .feature-page, .split-layout, .card-grid, .cta-block, .join-panel, .meet-panel { grid-template-columns: 1fr; }
+  .destination-feature { grid-template-columns: 1fr; }
+  .destination-feature--reverse .destination-visual { order: 0; }
+  .destination-visual { min-height: 0; aspect-ratio: 16 / 9; }
+  .destination-content { padding: 32px; }
   .feature-page > div, .feature-logo, .split-layout > :first-child, .split-layout > :nth-child(2), .card-grid > * { grid-column: auto; }
   .feature-logo { justify-self: start; max-width: 280px; }
   .section-block { padding: 72px 0; }
@@ -174,6 +190,8 @@ h3 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 1
   .events-card { padding: 32px 24px; }
   .event { grid-template-columns: 72px 1fr; gap: 12px; }
   .join-panel, .meet-panel { padding: 32px 24px; }
+  .destination-content { padding: 24px; }
+  .destination-content h3 { font-size: 30px; }
   .meet-facts li { grid-template-columns: 1fr; gap: 4px; }
   .horizontal-steps { grid-template-columns: 1fr; }
   .footer-top { grid-template-columns: 1fr; gap: 32px; padding-bottom: 48px; }

@@ -9,7 +9,7 @@ Static website for the SNOWSport Team. It introduces the team, its activities an
 - `impressum/index.html` and `datenschutz/index.html` contain the editable legal drafts. Each page keeps its own text; shared header and footer remain in `site.js`.
 - `site.js` renders the shared header and footer and displays the dates from `events.js`.
 - `styles.css` contains the shared layout and design tokens.
-- `assets/logos/` contains the supplied SVGs. `assets/fonts/` contains the locally hosted Inter font and its OFL license. `Prototype Pictures/` keeps the supplied design references locally and is excluded from Git.
+- `assets/logos/` contains the supplied SVGs. `assets/fonts/` contains the locally hosted Inter font and its OFL license. `assets/images/wintersport/` holds destination photos; its README documents image names and integration. `Prototype Pictures/` keeps the supplied design references locally and is excluded from Git.
 
 All internal links are relative, so the site also works under a GitHub Pages repository path.
 
