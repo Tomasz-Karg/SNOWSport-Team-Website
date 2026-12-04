@@ -9,12 +9,13 @@
     im Schneesport.">
   <title>SNOWSport TEAM Aachen – Ski, Snowboard und Gemeinschaft</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="events.js?v=2" defer></script>
-  <script src="site.js?v=2" defer></script>
+  <script src="events.js?v=3" defer></script>
+  <script src="site.js?v=4" defer></script>
 </head>
 <body data-root="./" data-page="home">
 <header data-site-header></header>
 <main>
+  <div class="home-opening">
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy">
@@ -22,17 +23,15 @@
           Willkommen beim <span>SNOWSport TEAM Aachen</span>
         </h1>
         <p>
-          Wir freuen uns dich auf unserer Website zu begrüßen! Hier findest
-          du alle Informationen rund ums SNOWSport Team Aachen. Wir sind eine
-          Gemienschaft aus Studierenden und Alumni, die eine gemeinsame
-          Begeisterung für den Ski und Snowboard Sport verbindet.
+          Wir sind Studierende und Alumni aus Aachen, die Ski und Snowboard
+          lieben. Entdecke unsere Fahrten, Kurse, Aus- und Fortbildungen und
+          das Teamleben.
         </p>
       </div>
       <aside class="events-card" aria-labelledby="events-title">
         <h2 id="events-title">Anstehende Termine</h2>
         <p>
-          Der Team-Treff, gemeinsame Aktivitäten und alles, was sonst
-          ansteht findest du hier.
+          Das steht als Nächstes bei uns an.
         </p>
         <div id="events-list" class="events-list" aria-live="polite">
           <p class="events-empty">Termine werden geladen …</p>
@@ -40,6 +39,13 @@
       </aside>
     </div>
   </section>
+
+  <figure class="container home-photo">
+    <img src="assets/images/homepage/Homepage Picture.jpg"
+         alt="Skifahrer blickt über eine verschneite Berglandschaft"
+         fetchpriority="high">
+  </figure>
+  </div>
 
   <section class="section-block section-tint"
            aria-labelledby="opportunities-title">
@@ -62,9 +68,9 @@
           </a>
         </article>
         <article class="info-card">
-          <h3>Ski- und Snowboardkurse</h3>
+          <h3>Ski- und Snowboardkurse leiten</h3>
           <p>
-            In der Skihalle Landgraaf Unterrichtserfahrung sammeln und
+            In der Skihalle Landgraaf als Übungsleitung tätig sein und
             neben dem Studium Geld verdienen.
           </p>
           <a class="text-link" href="wintersport/#skihalle">
@@ -72,7 +78,7 @@
           </a>
         </article>
         <article class="info-card">
-          <h3>Unterrichten lernen</h3>
+          <h3>Eigenes Skillset verbessern</h3>
           <p>
             Fahrtechnik und Methodik weiterentwickeln und dich für
             Einsätze qualifizieren.
@@ -82,8 +88,8 @@
         <article class="info-card">
           <h3>Gemeinschaft erleben</h3>
           <p>
-            Menschen treffen, Winter und Sommer zusammen verbringen
-            und Neues ausprobieren.
+            Viele tolle Events im Sommer und Winter, gemeinsame Unternehmungen
+            und ein aktives Teamleben.
           </p>
           <a class="text-link" href="team/#aktivitaeten">Zum Teamleben</a>
         </article>
@@ -96,17 +102,15 @@
       <div>
         <h2 id="meet-title">Dein erster Schritt: der Team-Treff.</h2>
         <p>
-          Jeden ersten Mittwoch im Monat um 20 Uhr treffen wir uns nach
-          bisherigen Angaben im Kuckucksnest, Mauerstraße 92, Aachen.
-          Ob Ski, Snowboard, Ausbildung oder einfach ein Kennenlernen –
-          bring deine Fragen mit.
-        </p>
-        <p class="small-note">
-          Zeit und Ort müssen vor Veröffentlichung bestätigt werden.
+          Jeden ersten Mittwoch im Monat um 20 Uhr treffen wir uns im
+          Kuckucksnest, Mauerstraße 92, Aachen. Ob Ski, Snowboard,
+          Fragen zu uns als SNOWSport-Team, zur Ausbildung oder einfach
+          nur ein ungezwungenes Kennenlernen unter Schneesportbegeisterten
+          – komm vorbei, du bist herzlich eingeladen!
         </p>
       </div>
       <div class="join-actions">
-        <a class="button button-light" href="team/#team-treff">
+        <a class="button button-light" href="team-treff/">
           Treffpunkt und Infos
         </a>
         <a class="text-link light-link" href=

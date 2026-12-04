@@ -1,22 +1,12 @@
 # Bilder für Wintersport
 
-Lege die Fotos der Skifahrten in die Zielordner:
+Die Fotos für Montafon und Davos liegen in den jeweiligen Zielordnern und sind
+auf der Wintersport-Seite eingebunden:
 
-- `montafon/montafon.webp`
-- `davos/davos.webp`
+- `montafon/Extratour Montafon 2026.JPEG`: Gruppenpanorama der Extratour.
+- `davos/Davos Placeholder Picture.JPEG`: vorläufiges Symbolbild aus Arosa.
 
-Bis die Fotos vorhanden sind, erscheinen dezente Farbflächen. Nach dem Ablegen
-der Dateien in den Zielordnern setze in `styles.css` bei
-`.destination-visual--montafon` und `.destination-visual--davos` jeweils
-`--destination-photo` auf `url("assets/images/wintersport/montafon/montafon.webp")`
-bzw. `url("assets/images/wintersport/davos/davos.webp")`.
-
-Verwende möglichst
-WebP-Bilder im Querformat (etwa 16:9, mindestens 1600 Pixel breit) und halte
-die Dateigröße für schnelle Ladezeiten klein. Der Bildausschnitt wird je nach
-Bildschirmgröße automatisch zugeschnitten; wichtige Motive daher mittig
-platzieren.
-
-Weitere Fotos eines Ziels können später im jeweiligen Ordner liegen und
-sprechend benannt werden. Für andere Seitenthemen eigene Ordner unter
-`assets/images/` anlegen.
+Wenn ein echtes Davos-Foto vorliegt, kann es die Platzhalterdatei ersetzen.
+Danach bitte auch den Symbolbild-Hinweis in `wintersport/index.html` entfernen.
+Weitere Bilder können in den Zielordnern abgelegt werden; zur Anzeige auf der
+Seite müssen sie zusätzlich im HTML eingebunden werden.
