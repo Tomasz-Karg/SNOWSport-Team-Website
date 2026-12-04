@@ -45,6 +45,9 @@ a:focus-visible, button:focus-visible {
   width: min(calc(100% - 64px), 1280px);
   margin-inline: auto;
 }
+body[data-page="home"] .container {
+  width: min(calc(100% - 64px), 1120px);
+}
 
 .site-header {
   background: var(--background);
@@ -168,15 +171,12 @@ h3 {
   margin-bottom: 0;
 }
 .home-photo {
-  width: min(calc(100% - 64px), 1120px);
   margin-block: 0;
 }
 .home-photo img {
   display: block;
   width: 100%;
   height: auto;
-  max-height: clamp(260px, calc(100svh - 420px), 520px);
-  object-fit: contain;
 }
 .button {
   display: inline-flex;
@@ -733,6 +733,9 @@ h3 {
   .container {
     width: min(calc(100% - 32px), 1280px);
   }
+  body[data-page="home"] .container {
+    width: min(calc(100% - 32px), 1120px);
+  }
   .header-inner {
     min-height: 72px;
     flex-wrap: nowrap;
@@ -801,12 +804,6 @@ h3 {
     align-items: stretch;
     padding-block: 64px;
     gap: 48px;
-  }
-  .home-photo {
-    width: min(calc(100% - 32px), 1120px);
-  }
-  .home-photo img {
-    max-height: none;
   }
   .training-photo--fortbildung img {
     aspect-ratio: 4 / 3;
