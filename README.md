@@ -2,6 +2,7 @@
 
 Static website for the SNOWSport Team. It introduces the team, its activities and ways to get
 involved. The intended production host is Cloudflare Pages at `snowsportteam-aachen.com`.
+GitHub Pages also serves a public copy from the repository.
 
 ## Structure
 
@@ -40,8 +41,9 @@ part of this website source check.
   when these details change.
 - Current prices, booking details and participation rules remain on the linked Hochschulsport pages.
 - The site operator and public contact details in `impressum/` and `datenschutz/` were confirmed
-  by Tomasz Karg. The privacy notice describes Cloudflare Pages and anticipated Web Analytics;
-  check the deployed site for analytics, cookies and additional requests after each hosting change.
+  by Tomasz Karg. The privacy notice describes both Cloudflare Pages and the GitHub Pages copy,
+  as well as anticipated Cloudflare Web Analytics. Check each deployed site for analytics, cookies
+  and additional requests after hosting changes.
 - Internal privacy audit and publication checklist are kept locally in `docs/`, which is excluded
   from Git so they cannot be served by branch-based GitHub Pages.
 
@@ -49,6 +51,7 @@ part of this website source check.
 
 - **Cloudflare Pages:** Connect the repository, leave the build command empty, and use `.` as the
   output directory. Set `snowsportteam-aachen.com` as the custom domain in the Pages project.
+- **GitHub Pages:** A public copy is deployed from the repository on GitHub's `github.io` domain.
 
 After deploying, check the production domain, internal links, media files and legal pages. The
 website's event, meeting and media details should be reviewed regularly by the team.
