@@ -1,15 +1,15 @@
 ﻿# SNOWSport TEAM Aachen
 
 Static website for the SNOWSport Team. It introduces the team, its activities and ways to get
-involved. GitHub Pages and Cloudflare Pages can host it without a build step.
+involved. The intended production host is Cloudflare Pages at `snowsportteam-aachen.com`.
 
 ## Structure
 
 - `index.html` is the homepage.
 - `wintersport/`, `lehrgaenge/`, `team/`, `team-treff/`, `skiboerse/`, and `gluehende-kante/` each
   contain an `index.html` for a clean `/section/` URL.
-- `impressum/index.html` and `datenschutz/index.html` contain the editable legal drafts. Each page
-  keeps its own text; shared header and footer remain in `site.js`.
+- `impressum/index.html` and `datenschutz/index.html` contain the legal notices. Each page keeps
+  its own text; shared header and footer remain in `site.js`.
 - `site.js` renders the shared header and footer and displays the dates from `events.js`.
 - `styles.css` contains the shared layout and design tokens.
 - `assets/logos/` contains the supplied SVGs. `assets/fonts/` contains the locally hosted Inter font
@@ -17,7 +17,7 @@ involved. GitHub Pages and Cloudflare Pages can host it without a build step.
   where to add images. `Prototype Pictures/` keeps the supplied design references locally and is
   excluded from Git.
 
-All internal links are relative, so the site also works under a GitHub Pages repository path.
+All internal links are relative, so the site works on the custom domain and in local previews.
 
 ## Local preview
 
@@ -35,22 +35,20 @@ part of this website source check.
 
 - Edit `events.js` to update the homepage date card. Entries use `YYYY-MM-DD` dates and 24-hour
   times. Add an optional `href` relative to the site root to make the entire event clickable (for
-  example, `team-treff/`). The current entries came from the mockup and are examples until
-  confirmed.
-- The Team-Treff time and location are marked as needing confirmation on the homepage and team page.
+  example, `team-treff/`). Check event dates with the team before each update.
+- The homepage and Team-Treff page show the recurring meeting time and location. Keep both in sync
+  when these details change.
 - Current prices, booking details and participation rules remain on the linked Hochschulsport pages.
-- Complete and review `impressum/` and `datenschutz/` before **any public release**, including a
-  feedback preview. Both pages currently contain prominent placeholders.
+- The site operator and public contact details in `impressum/` and `datenschutz/` were confirmed
+  by Tomasz Karg. The privacy notice describes Cloudflare Pages and anticipated Web Analytics;
+  check the deployed site for analytics, cookies and additional requests after each hosting change.
 - Internal privacy audit and publication checklist are kept locally in `docs/`, which is excluded
   from Git so they cannot be served by branch-based GitHub Pages.
 
 ## Hosting
 
-- **GitHub Pages:** Publish the repository root from the `main` branch in the repository's Pages
-  settings. The included `.nojekyll` file keeps the static files as they are. A project site will
-  appear at `https://<username>.github.io/<repository>/`.
 - **Cloudflare Pages:** Connect the repository, leave the build command empty, and use `.` as the
-  output directory.
+  output directory. Set `snowsportteam-aachen.com` as the custom domain in the Pages project.
 
-The calendar entries are examples. Public hosting must stay disabled until the legal drafts and the
-internal publication checklist are completed and checked.
+After deploying, check the production domain, internal links, media files and legal pages. The
+website's event, meeting and media details should be reviewed regularly by the team.

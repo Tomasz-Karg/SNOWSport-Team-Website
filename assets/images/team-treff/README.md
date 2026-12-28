@@ -1,7 +1,7 @@
-# Foto für den Team-Treff
+# Bild für den Team-Treff
 
-Lege hier später ein Foto mit dem Dateinamen `team-treff.webp` ab. Es erscheint
-automatisch rechts neben „Komm zum Team-Treff“; bis dahin bleibt die farbige
-Bildfläche sichtbar. Ein Querformatfoto mit mindestens 1200 Pixel Breite ist
-empfehlenswert. Wichtige Personen oder Motive sollten möglichst mittig stehen,
-da der Ausschnitt je nach Bildschirmgröße variiert.
+`flyer-front.png` zeigt die Vorderseite des SNOWSport TEAM-Flyers neben dem
+Seitentitel. Der vollständige Flyer ist auf der Team-Treff-Seite als PDF verlinkt.
+
+Wenn später ein anderes Bild an diese Stelle soll, den Bildpfad und den
+Alternativtext in `team-treff/index.html` anpassen.

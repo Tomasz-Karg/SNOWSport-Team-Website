@@ -348,6 +348,58 @@ h3 {
 .page-hero .feature-page h1 {
   max-width: 760px;
 }
+.wintersport-page-hero {
+  padding-block: 72px;
+}
+.wintersport-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: clamp(32px, 4vw, 64px);
+  align-items: center;
+}
+.wintersport-hero h1 {
+  font-size: clamp(38px, 3.5vw, 60px);
+  hyphens: auto;
+}
+.wintersport-hero .page-lead {
+  margin-bottom: 0;
+}
+.wintersport-hero-photo {
+  margin: 0;
+}
+.wintersport-hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.skiboerse-page-hero {
+  padding-block: 64px;
+  background: linear-gradient(130deg, #e1edf5, var(--background) 68%);
+}
+.skiboerse-hero {
+  max-width: 950px;
+}
+.skiboerse-hero h1 {
+  font-size: clamp(38px, 4vw, 58px);
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+.skiboerse-hero > div {
+  max-width: 760px;
+}
+.skiboerse-tech {
+  max-width: 760px;
+  margin-top: 48px;
+  padding: 32px;
+  border-left: 4px solid var(--accent);
+  background: var(--background);
+}
+.skiboerse-tech h3 {
+  margin-bottom: 12px;
+}
+.skiboerse-tech p {
+  margin-bottom: 16px;
+}
 .feature-page {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -375,24 +427,20 @@ h3 {
 .team-treff-hero .page-lead {
   margin-bottom: 0;
 }
-.team-treff-visual {
-  display: flex;
-  align-items: flex-end;
-  min-width: 0;
-  aspect-ratio: 4 / 3;
-  padding: 32px;
-  color: var(--white);
-  background-color: #9fb6cb;
-  background-image:
-    linear-gradient(160deg, rgba(40,76,140,.18), rgba(32,42,53,.62)),
-    url("assets/images/team-treff/team-treff.webp");
-  background-position: center;
-  background-size: cover;
+.team-treff-poster {
+  width: min(100%, 360px);
+  margin: 0;
+  justify-self: center;
 }
-.team-treff-visual span {
-  font-size: 30px;
-  font-weight: 600;
-  letter-spacing: -.03em;
+.team-treff-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 16px 40px rgba(32, 42, 53, .18);
+}
+.team-treff-poster figcaption {
+  margin-top: 12px;
+  font-size: 15px;
 }
 .section-block {
   padding: 96px 0;
@@ -419,9 +467,9 @@ h3 {
   font-size: 14px;
 }
 .training-photo--fortbildung img {
-  aspect-ratio: 16 / 7;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: center 58%;
+  object-position: center 45%;
 }
 .split-layout {
   display: grid;
@@ -705,14 +753,6 @@ h3 {
   font-size: 17px;
   margin-bottom: 32px;
 }
-.legal-draft {
-  border-left: 4px solid var(--accent);
-  padding-left: 16px;
-}
-.legal-placeholder {
-  font-weight: 600;
-}
-
 @media (max-width: 1120px) {
   .header-inner {
     flex-wrap: wrap;
@@ -817,15 +857,14 @@ h3 {
   .page-hero {
     padding: 72px 0;
   }
+  .wintersport-hero {
+    grid-template-columns: 1fr;
+  }
   .page-lead, .hero-lead {
     font-size: 20px;
   }
   .feature-page, .team-treff-hero, .split-layout, .card-grid, .cta-block, .join-panel, .meet-panel {
     grid-template-columns: 1fr;
-  }
-  .team-treff-visual {
-    min-height: 0;
-    aspect-ratio: 16 / 10;
   }
   .destination-feature {
     grid-template-columns: 1fr;
@@ -903,8 +942,8 @@ h3 {
   .destination-content h3 {
     font-size: 30px;
   }
-  .team-treff-visual {
-    padding: 24px;
+  .team-treff-poster {
+    width: min(100%, 320px);
   }
   .meet-facts li {
     grid-template-columns: 1fr;
